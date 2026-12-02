@@ -1,0 +1,6 @@
+{
+  "name": "LudoLink",
+  "description": "Offline multiplayer Ludo and Drop 4 board game with Wi-Fi Hotspot LAN, Bluetooth P2P, Pass-and-Play, and real-time local chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

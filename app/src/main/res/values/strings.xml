@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">LudoLink</string>
+    <string name="tagline_offline">100% Offline • Zero Internet Needed</string>
+    <string name="hero_title">Play Together, Anywhere</string>
+    <string name="hero_subtitle">Host a Hotspot, connect over Wi-Fi or Bluetooth, and chat live in-game.</string>
+    <string name="your_profile">Your Player Profile</string>
+    <string name="player_name_label">Nickname</string>
+    <string name="choose_mode">Choose How to Play</string>
+    <string name="mode_wifi_title">Wi-Fi / Hotspot LAN</string>
+    <string name="mode_wifi_desc">Auto-discover nearby rooms or join by local IP. Supports 2–4 players + real-time chat.</string>
+    <string name="mode_bt_title">Bluetooth P2P</string>
+    <string name="mode_bt_desc">Direct phone-to-phone link with no Wi-Fi or hotspot needed. 2 players + live chat.</string>
+    <string name="mode_pass_title">Pass &amp; Play</string>
+    <string name="mode_pass_desc">Play with 2–4 friends on one phone with quick table reactions.</string>
+    <string name="mode_bot_title">Solo vs Smart Bots</string>
+    <string name="mode_bot_desc">Practice offline anytime against tactical AI opponents.</string>
+    <string name="share_apk_title">Share App APK Offline</string>
+    <string name="share_apk_desc">Send LudoLink.apk directly to a friend via Bluetooth or Nearby Share.</string>
+    <string name="lobby_title">Offline Lobby</string>
+    <string name="chat_placeholder">Message players offline…</string>
+    <string name="send_message">Send</string>
+    <string name="open_chat">Open real-time chat</string>
+    <string name="close_chat">Close chat</string>
+    <string name="back_nav">Back</string>
+    <string name="roll_dice">Roll Dice</string>
+</resources>
